@@ -198,11 +198,6 @@ Please follow the Python style guide (PEP8) and add docstrings for public functi
 
 - Inspired by actuarial best practice for retention modeling and by open-source model explainability work (SHAP)
 
----
-
-## License
-
-This project is open-source. Replace or confirm the LICENSE file as appropriate. Suggested: MIT License.
 
 ---
 
